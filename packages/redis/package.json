@@ -23,9 +23,9 @@
     "@qafe/config": "workspace:*",
     "@types/node": "^24.19.0",
     "typescript": "~6.0.3",
-    "vitest": "^5.0.2"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
-    "ioredis": "^6.0.0"
+    "ioredis": "^6.1.0"
   }
 }
